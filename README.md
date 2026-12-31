@@ -560,6 +560,8 @@ Hi. This is she. Who's speaking?
 
 其次，你还能用 Youglish 判断一个词组或者表达常不常用，是否口语化。比如你有两个类似的表达，但是不确定哪个更地道，这个时候可以比较它们在 Youglish 的结果数。
 
+补充一个无每日次数限制、免登录的影视原片互补工具：[XO English 职场口语原片检索台](https://www.xoenglish.com/tools/workplace-spoken-english/)（索引 494 万句美剧、电影、TED 演讲与经典原著台词，支持按短语连播 5 段真实对话原片，并可直观对比同一表达在影视口语、TED 演讲与书面原著中的真实使用频率，适合外企开会与技术面试口语纠偏）。
+
 
 
 
